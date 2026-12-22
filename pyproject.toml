@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "epicmail"
+version = "0.1.0"
+description = "Python client for the EpicMail Sending API"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["email", "epicmail", "transactional", "sending api"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Communications :: Email",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/AlmisbahTS/epicmail-python"
+Documentation = "https://webmail.epickod.com/docs/api/python"
+Issues = "https://github.com/AlmisbahTS/epicmail-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/epicmail"]
